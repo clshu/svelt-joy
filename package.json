@@ -2,10 +2,9 @@
 	"name": "joy",
 	"version": "0.0.1",
 	"private": true,
+	"packageManager": "pnpm@12.23.0",
 	"engines": {
-		"node": "18.17.1",
-		"npm": "9.6.7",
-		"pnpm": "8.6.12"
+		"node": "24.15.0"
 	},
 	"scripts": {
 		"start": "node server.js",

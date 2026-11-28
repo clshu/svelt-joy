@@ -1,5 +1,10 @@
 # Notes
 
+## Deployment
+
+- Deployed as tvusa app in Heroku. Need michael.shu@thermovisionusa.com credential to login heroku.
+- https://tvusa-425c2a08c63c.herokuapp.com
+  
 ## Play with regex
 
 - regexr.com
